@@ -93,7 +93,6 @@ Follow these steps to run the project locally.
 
 ---
 
----
 <div align="center">
   <i>Built with ❤️ using Flutter & Supabase</i>
 </div>
